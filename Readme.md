@@ -20,6 +20,7 @@ A brute tool that aim to translate NUT files
 - The Song of Saya (Steam and Steam +18)
 - Kishin Houkou Demonbane
 - DRAMAtical Murder (Jast USA and Steam)
+- DRAMAtical Murder re:code NITRO ARCHIVE (Steam)
 - Full Metal Daemon Muramasa (Jast USA)
 - Slow Damage (Jast USA)
 - sweet pool (JastUSA and Steam)
